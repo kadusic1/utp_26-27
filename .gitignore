@@ -1,5 +1,8 @@
 *udzbenik*
 
+# idea
+*.idea
+
 # Prevedeni objekti
 *.o
 *.obj
