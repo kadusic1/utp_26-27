@@ -20,6 +20,10 @@ Create [02_void_functions_and_prototypes.cpp](cpp/02_void_functions_and_prototyp
 
 From `step-4`, finish `int minimumOfFour(int first, int second, int third, int fourth)` in [03_minimum_of_four.cpp](cpp/03_minimum_of_four.cpp). Return the smallest argument. Keep output in `main()`. You may use `if` statements or `std::min` from `<algorithm>`. Test `8 -3 10 2`, four equal numbers, and a case where the last number is smallest. The starter compiles and runs, but its placeholder result is intentionally incomplete.
 
+## Step 5: Minimum solution
+
+Compare your function with `step-5`. The solution compares two pairs, then compares the smaller value from each pair. An `if` solution is equally valid if it handles all four inputs.
+
 
 ## Build and run
 
