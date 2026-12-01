@@ -32,6 +32,10 @@ Run [04_perimeter_area_overloading.cpp](cpp/04_perimeter_area_overloading.cpp). 
 
 Run [05_default_parameters.cpp](cpp/05_default_parameters.cpp). Its declaration gives `showLabel` a default value of `true`. Compare `printNumber(6)` with `printNumber(6, false)`. Optional parameters must come after required parameters.
 
+## Step 8: Values and references
+
+Run [06_pass_by_value_and_reference.cpp](cpp/06_pass_by_value_and_reference.cpp). A value parameter receives a copy. An `int&` parameter refers to the caller's integer and can change it. A `const std::string&` reads a string without copying or changing it.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.
