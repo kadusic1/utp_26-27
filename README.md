@@ -36,6 +36,10 @@ Run [05_default_parameters.cpp](cpp/05_default_parameters.cpp). Its declaration 
 
 Run [06_pass_by_value_and_reference.cpp](cpp/06_pass_by_value_and_reference.cpp). A value parameter receives a copy. An `int&` parameter refers to the caller's integer and can change it. A `const std::string&` reads a string without copying or changing it.
 
+## Step 9: Scope and lifetime
+
+Run [07_scope_and_lifetime.cpp](cpp/07_scope_and_lifetime.cpp). An ordinary local variable starts again on each call; a `static` local remembers its value. Scope describes where a name is visible, while lifetime describes how long its object exists.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.

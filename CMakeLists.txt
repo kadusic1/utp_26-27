@@ -11,6 +11,7 @@ add_executable(03_minimum_of_four cpp/03_minimum_of_four.cpp)
 add_executable(04_perimeter_area_overloading cpp/04_perimeter_area_overloading.cpp)
 add_executable(05_default_parameters cpp/05_default_parameters.cpp)
 add_executable(06_pass_by_value_and_reference cpp/06_pass_by_value_and_reference.cpp)
+add_executable(07_scope_and_lifetime cpp/07_scope_and_lifetime.cpp)
 
 # MinGW's libstdc++ requires this library for C++23 print support.
 if(MINGW)
