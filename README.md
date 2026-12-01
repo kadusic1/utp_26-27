@@ -40,6 +40,10 @@ Run [06_pass_by_value_and_reference.cpp](cpp/06_pass_by_value_and_reference.cpp)
 
 Run [07_scope_and_lifetime.cpp](cpp/07_scope_and_lifetime.cpp). An ordinary local variable starts again on each call; a `static` local remembers its value. Scope describes where a name is visible, while lifetime describes how long its object exists.
 
+## Step 10: Test and debug
+
+Use [08_testing_and_debugging.cpp](cpp/08_testing_and_debugging.cpp) to check expected and actual answers for ordinary and boundary cases. Set a breakpoint before a function call, choose **Debug**, and use **Step Into** to watch the parameters.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.
