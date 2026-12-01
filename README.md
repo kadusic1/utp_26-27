@@ -16,6 +16,10 @@ The example prints `2 + 3 = 5` twice to compare output styles. `std::cout` comes
 
 Create [02_void_functions_and_prototypes.cpp](cpp/02_void_functions_and_prototypes.cpp) as a separate runnable program. Write `void sayHello();` before `main()`, call `sayHello()` in `main()`, and put its definition below. A C++ declaration must be visible before the call; the body may come later. JavaScript function declarations are hoisted, while Python looks up the name when the call runs. These are different language rules.
 
+## Step 4: Student task, minimum of four
+
+From `step-4`, finish `int minimumOfFour(int first, int second, int third, int fourth)` in [03_minimum_of_four.cpp](cpp/03_minimum_of_four.cpp). Return the smallest argument. Keep output in `main()`. You may use `if` statements or `std::min` from `<algorithm>`. Test `8 -3 10 2`, four equal numbers, and a case where the last number is smallest. The starter compiles and runs, but its placeholder result is intentionally incomplete.
+
 
 ## Build and run
 
