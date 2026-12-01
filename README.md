@@ -12,6 +12,10 @@ Define `int add(int a, int b)` above `main()` and return `a + b`. The values `2`
 
 The example prints `2 + 3 = 5` twice to compare output styles. `std::cout` comes from `<iostream>`; `std::endl` ends the line and flushes the stream. `std::print` and `std::println` come from `<print>` in C++23. `std::print` writes `2 + 3 = ` without ending the line; `std::println("{}", add(2, 3))` writes the result and ends the line. The `{}` marks where the value goes. Always include `<print>` directly when using these functions. One library may include it indirectly through `<iostream>`, but another may not.
 
+## Step 3: Add `void` and a prototype
+
+Create [02_void_functions_and_prototypes.cpp](cpp/02_void_functions_and_prototypes.cpp) as a separate runnable program. Write `void sayHello();` before `main()`, call `sayHello()` in `main()`, and put its definition below. A C++ declaration must be visible before the call; the body may come later. JavaScript function declarations are hoisted, while Python looks up the name when the call runs. These are different language rules.
+
 
 ## Build and run
 
