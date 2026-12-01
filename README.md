@@ -28,6 +28,10 @@ Compare your function with `step-5`. The solution compares two pairs, then compa
 
 Run [04_perimeter_area_overloading.cpp](cpp/04_perimeter_area_overloading.cpp). `perimeter(side)` uses the square formula, while `perimeter(width, height)` uses the rectangle formula. The same name can have different parameter lists. Predict which function each call selects before running the program.
 
+## Step 7: Default parameters
+
+Run [05_default_parameters.cpp](cpp/05_default_parameters.cpp). Its declaration gives `showLabel` a default value of `true`. Compare `printNumber(6)` with `printNumber(6, false)`. Optional parameters must come after required parameters.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.
