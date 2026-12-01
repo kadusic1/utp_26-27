@@ -1,0 +1,43 @@
+*udzbenik*
+
+# Prevedeni objekti
+*.o
+*.obj
+*.slo
+*.lo
+*.d
+*.gch
+*.pch
+
+# Biblioteke
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Izvrsni fajlovi
+*.exe
+*.out
+*.app
+a.out
+
+# Build direktoriji
+build/
+cmake-build-*/
+out/
+bin/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+_deps/
+
+# Editori
+.vscode/
+.idea/
+.cache/
