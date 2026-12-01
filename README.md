@@ -24,6 +24,9 @@ From `step-4`, finish `int minimumOfFour(int first, int second, int third, int f
 
 Compare your function with `step-5`. The solution compares two pairs, then compares the smaller value from each pair. An `if` solution is equally valid if it handles all four inputs.
 
+## Step 6: Function overloading
+
+Run [04_perimeter_area_overloading.cpp](cpp/04_perimeter_area_overloading.cpp). `perimeter(side)` uses the square formula, while `perimeter(width, height)` uses the rectangle formula. The same name can have different parameter lists. Predict which function each call selects before running the program.
 
 ## Build and run
 
