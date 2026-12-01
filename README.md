@@ -6,6 +6,12 @@ This branch records one stage of the classroom build. Open this folder in CLion 
 
 Open `CMakeLists.txt` and find the `01_functions_intro` target. Run it and check that the console prints `Ready`. `main()` is where execution begins. The CMake file tells CLion which source file to compile and which C++ standard to use.
 
+## Step 2: Define and call a function
+
+Define `int add(int a, int b)` above `main()` and return `a + b`. The values `2` and `3` in `add(2, 3)` are arguments; `a` and `b` are the corresponding parameters. `return` sends the result back to `main()`. The function does not print anything by itself.
+
+The example prints `2 + 3 = 5` twice to compare output styles. `std::cout` comes from `<iostream>`; `std::endl` ends the line and flushes the stream. `std::print` and `std::println` come from `<print>` in C++23. `std::print` writes `2 + 3 = ` without ending the line; `std::println("{}", add(2, 3))` writes the result and ends the line. The `{}` marks where the value goes. Always include `<print>` directly when using these functions. One library may include it indirectly through `<iostream>`, but another may not.
+
 
 ## Build and run
 
