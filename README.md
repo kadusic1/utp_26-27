@@ -44,6 +44,17 @@ Run [07_scope_and_lifetime.cpp](cpp/07_scope_and_lifetime.cpp). An ordinary loca
 
 Use [08_testing_and_debugging.cpp](cpp/08_testing_and_debugging.cpp) to check expected and actual answers for ordinary and boundary cases. Set a breakpoint before a function call, choose **Debug**, and use **Step Into** to watch the parameters.
 
+## Step 11: Student task, one number
+
+From `step-11`, complete `isMultipleOfThree(int value)` in [09_is_multiple_of_three.cpp](cpp/09_is_multiple_of_three.cpp). The ready-made `main()` reads one integer, calls your function, and prints the answer. Replace the placeholder `return false;` with a test using `%`. You only need to change the helper function.
+
+| Input | Expected result |
+| --- | --- |
+| `12` | `12 is a multiple of three.` |
+| `14` | `14 is not a multiple of three.` |
+| `0` | `0 is a multiple of three.` |
+| `-6` | `-6 is a multiple of three.` |
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.

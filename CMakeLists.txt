@@ -13,6 +13,7 @@ add_executable(05_default_parameters cpp/05_default_parameters.cpp)
 add_executable(06_pass_by_value_and_reference cpp/06_pass_by_value_and_reference.cpp)
 add_executable(07_scope_and_lifetime cpp/07_scope_and_lifetime.cpp)
 add_executable(08_testing_and_debugging cpp/08_testing_and_debugging.cpp)
+add_executable(09_is_multiple_of_three cpp/09_is_multiple_of_three.cpp)
 
 # MinGW's libstdc++ requires this library for C++23 print support.
 if(MINGW)
