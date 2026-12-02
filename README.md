@@ -55,6 +55,10 @@ From `step-11`, complete `isMultipleOfThree(int value)` in [09_is_multiple_of_th
 | `0` | `0 is a multiple of three.` |
 | `-6` | `-6 is a multiple of three.` |
 
+## Step 12: Divisibility solution
+
+Compare your result with `step-12`. The helper returns `value % 3 == 0`. `%` gives the remainder after division, so `0` means the number is divisible by three. The function returns a `bool`; `main()` decides which message to print.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.

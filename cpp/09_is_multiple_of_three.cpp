@@ -30,6 +30,6 @@ int main() {
 }
 
 bool isMultipleOfThree(int value) {
-    // TODO: Check whether division by three leaves a remainder of zero.
-    return false;
+    // A zero remainder means three divides value exactly, including zero.
+    return value % 3 == 0;
 }
