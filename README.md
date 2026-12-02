@@ -59,6 +59,12 @@ From `step-11`, complete `isMultipleOfThree(int value)` in [09_is_multiple_of_th
 
 Compare your result with `step-12`. The helper returns `value % 3 == 0`. `%` gives the remainder after division, so `0` means the number is divisible by three. The function returns a `bool`; `main()` decides which message to print.
 
+## Step 13: One program in three C++ files
+
+[10_header_auto_using_main.cpp](cpp/10_header_auto_using_main.cpp) calls functions described in [10_function_helpers.h](cpp/10_function_helpers.h). [10_function_helpers.cpp](cpp/10_function_helpers.cpp) defines `addNumbers`, while the small `doubleNumber` function is defined in the header with `inline`. The main file uses `const auto sum = addNumbers(2, 3);` to let the compiler deduce `int`, and `using std::print;` and `using std::println;` to use two standard library names without repeating `std::`. CMake builds both `.cpp` files into one executable. Run the `10_header_auto_using` target; its output is `Sum: 5` and `Twice the sum: 10`.
+
+The runnable code includes `<print>`. Some C++23 toolchains can provide standard library names through `import std;`, but that requires module support in the compiler, library, and build system. This classroom project uses headers so the target works with the configured toolchain. Even when `import std;` is available, the project header `"10_function_helpers.h"` is still needed.
+
 ## Build and run
 
 Choose an available target in CLion and click **Run**. From a terminal, use `cmake -S . -B build` and `cmake --build build`. The `build/` folder is generated output.

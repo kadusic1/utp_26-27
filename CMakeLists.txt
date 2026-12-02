@@ -14,9 +14,14 @@ add_executable(06_pass_by_value_and_reference cpp/06_pass_by_value_and_reference
 add_executable(07_scope_and_lifetime cpp/07_scope_and_lifetime.cpp)
 add_executable(08_testing_and_debugging cpp/08_testing_and_debugging.cpp)
 add_executable(09_is_multiple_of_three cpp/09_is_multiple_of_three.cpp)
+add_executable(10_header_auto_using
+    cpp/10_header_auto_using_main.cpp
+    cpp/10_function_helpers.cpp
+)
 
 # MinGW's libstdc++ requires this library for C++23 print support.
 if(MINGW)
     target_link_libraries(01_functions_intro PRIVATE stdc++exp)
     target_link_libraries(05_default_parameters PRIVATE stdc++exp)
+    target_link_libraries(10_header_auto_using PRIVATE stdc++exp)
 endif()
