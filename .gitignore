@@ -44,3 +44,6 @@ _deps/
 .vscode/
 .idea/
 .cache/
+
+# Excalidraw izvorni fajlovi
+*.excalidraw
