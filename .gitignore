@@ -47,3 +47,7 @@ _deps/
 
 # Excalidraw izvorni fajlovi
 *.excalidraw
+
+*plusevi*
+*quiz*
+
